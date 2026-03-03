@@ -14,6 +14,7 @@ def _print_ops_list():
     print('- - subtraction')
     print('+ - addition')
     print('** or ^ - power')
+_print_ops_list()
 
 while True: 
     equation = input('> ')
