@@ -1,0 +1,1 @@
+This is a simple CLI calculator project for learning purposes.
