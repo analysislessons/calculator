@@ -7,7 +7,13 @@ def calculate(equation):
         return None
     return result
 
-
+def _print_ops_list():
+    print('\nOperators:')
+    print('* - multiplication')
+    print('/ - division')
+    print('- - subtraction')
+    print('+ - addition')
+    print('** or ^ - power')
 
 while True: 
     equation = input('> ')
